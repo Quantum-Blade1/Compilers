@@ -120,4 +120,4 @@ llvm kaleidoscope tutorial if you want to go backend
 
 ---
 
-*compilers are goated*
+*compilers are the floor, everything else is furniture*
